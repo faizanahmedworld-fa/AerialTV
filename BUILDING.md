@@ -19,7 +19,7 @@ Channels come from the public [iptv-org/iptv](https://github.com/iptv-org/iptv) 
 * Playlists come from iptv-org.github.io, GitHub raw and jsDelivr, started 2.5 seconds apart, and the first good answer wins. Some ISPs block github.io. The last good list is cached for 6 hours and used offline.
 * Signal bars (`StreamHealth.kt`, `SignalBarsView.kt`): after the channel list loads, every channel's first links are probed in the background, six at a time, favourites and For you first. How fast the server answers gives 4, 3 or 2 bars; no answer gives 1. While a channel plays, its bars come from how far ahead the player has buffered and how often it has stalled. Results are kept per country in `Prefs` for six hours, so the next start shows bars straight away and only stale channels are checked again. Probing pauses when the app is in the background.
 * App language: Settings, App language switches the menus with `AppCompatDelegate.setApplicationLocales`. Translations live in `app/src/main/res/values-<locale>/strings.xml` (zh-rCN, zh-rTW, ar, es, fr, de, pt, ru, hi, ur, tr, in) and the list of offered languages is `AppLanguages.kt`. `res/xml/locales_config.xml` tells Android 13+ the same list so the system per app language setting works too. Category names come from `Categories.label(context, id)`, which maps iptv-org's category ids to translated strings.
-* Android 5.0 and up. APK is about 2.3 MB.
+* Android 7.0 and up (minSdk 24, which Play's automatic protection requires). APK is about 2.3 MB.
 
 ## Project layout
 

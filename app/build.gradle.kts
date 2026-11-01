@@ -17,9 +17,9 @@ android {
 
     defaultConfig {
         applicationId = "tv.aerialtv.app"
-        minSdk = 21
+        minSdk = 24
         targetSdk = 35
-        versionCode = 4
+        versionCode = 5
         versionName = "1.3"
 
         // Optional mirror of the iptv-org playlists on your own domain, e.g.

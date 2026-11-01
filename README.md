@@ -189,6 +189,6 @@ Aerial TV doesn't host or control any of the streams it plays. They are free pub
 <br>
 
 <p align="center">
-  <sub>Works on Android 5.0 or newer. The app is about 2 MB. Windows 10 and 11 for the desktop version.<br>
+  <sub>Works on Android 7.0 or newer. The app is about 2 MB. Windows 10 and 11 for the desktop version.<br>
   Building the app yourself? See <a href="BUILDING.md">BUILDING.md</a>.</sub>
 </p>
