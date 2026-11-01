@@ -124,7 +124,7 @@ Note the honest caveat: Aerial TV plays whatever the broadcasters publish, inclu
 ## 6. Testing track and the 12 tester rule
 
 1. **Release, Testing, Closed testing.** Create a track called "Friends".
-2. Upload `app/build/outputs/bundle/release/app-release.aab` (built on 27 October 2026, version 1.3, versionCode 4). Play will offer **Play App Signing**. Accept it. Your existing key in `signing/aerialtv-release.jks` becomes the upload key, so the same `./gradlew bundleRelease` command keeps working.
+2. Upload `app/build/outputs/bundle/release/app-release.aab` (built on 27 October 2026, version 1.3, versionCode 6, targetSdk 36). Play will offer **Play App Signing**. Accept it. Your existing key in `signing/aerialtv-release.jks` becomes the upload key, so the same `./gradlew bundleRelease` command keeps working.
 3. Add testers by email list, at least 12 Gmail addresses, then share the opt in link Play gives you.
 4. Each tester opens the link, presses "Become a tester", then installs from Play. They must stay opted in for 14 days.
 5. After 14 days, press **Apply for production access** on the dashboard. Google asks a few questions about what you learnt from testing. Short honest answers are fine ("Tested on Fire TV Stick 4K, Mi Box and three phones; fixed the channel list focus on older boxes").

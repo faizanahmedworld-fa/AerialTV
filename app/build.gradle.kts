@@ -13,13 +13,13 @@ val keystoreProps = Properties().apply {
 
 android {
     namespace = "tv.aerialtv.app"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "tv.aerialtv.app"
         minSdk = 24
-        targetSdk = 35
-        versionCode = 5
+        targetSdk = 36
+        versionCode = 6
         versionName = "1.3"
 
         // Optional mirror of the iptv-org playlists on your own domain, e.g.
